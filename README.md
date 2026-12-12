@@ -18,6 +18,22 @@ I'm open to internships and project work in AI/ML and full stack.
 
 ## Projects
 
+### [EkaYantra](https://github.com/Parva-28/EkaYantra)
+
+**A visual task factory that tests whether AI vision models really read an image or just guess.** I built it for the Innodata AI Hackathon on Hack2skill (Track 2: Visual Task Factory). · [Live demo](https://ekayantra.onrender.com)
+
+<p align="center">
+  <img src="/assets/ekayantra-workspace.webp" width="49%" alt="EkaYantra workspace asking 'Can AI read the route?', showing a network diagram where one link has failed, with buttons for four versions of the network and a Reveal proof button, above stats for 715 saved visual tasks, 25 image families and 16 of 16 benchmark answers confirmed twice">
+  <img src="/assets/ekayantra-understanding.webp" width="49%" alt="EkaYantra Method page asking 'Does a right answer mean the model understood the image?', comparing accuracy and understanding bars with 95% intervals for five vision models, from Mistral Large 4 at 100% to SmolVLM 500M at 35% accuracy but 13% understanding">
+</p>
+
+- **Makes its own questions and proves the answers:** 25 image families, from network diagrams and circuit schematics to ECG strips and flood maps. Every answer is checked without any AI model; network answers are solved twice, by NetworkX and by a separate solver.
+- **Main study:** a frozen 16-diagram benchmark that asks whether one failed link really cuts off a server. One small model scored 12/16 yet caught none of the 4 real outages.
+- **Right answer or real understanding?** 256 verified redraws test whether a correct answer survives when the same task is redrawn. SmolVLM falls from 35% to 13%, while Mistral Large 4 kept every task it finished.
+- **Five vision models from 0.5B to about 1T parameters**, run offline with llama.cpp and through free API tiers. Every score links back to its image, raw reply and proof. 288 tests, mutation-tested checkers, and the whole project cost $0.
+
+`Next.js` `React` `TypeScript` `FastAPI` `Python` `NetworkX` `Pillow` `SQLite` `llama.cpp` `OpenRouter` `Docker`
+
 ### KHOJ.AI (खोज.AI)
 
 **AI that finds real work for companies and people, calls to qualify it, and books the meeting.** *Khoj* means "search" in Hindi. I was team leader, building it with Jenil Bhisra and Mahaan Thakkar for the Chaos2Commit hackathon by Futurrizon × CHARUSAT, where we reached the Top 7 out of 45 teams.
@@ -76,6 +92,7 @@ My personal site, built with React and Vite and deployed to GitHub Pages through
 
 | Hackathon | Result | Project |
 | --- | --- | --- |
+| Innodata AI Hackathon on Hack2skill, Track 2 | Called back by the organisers for further evaluation | EkaYantra |
 | IBM Bob AI Hackathon × CHARUSAT | First Runner-Up out of 550+ teams, ₹25,000 prize | YieldGuard |
 | Chaos2Commit, Futurrizon × CHARUSAT | Top 7 out of 45 teams | KHOJ.AI |
 | RECKON 7.0, JIET College, Jodhpur | National finals | EmoDiary |
